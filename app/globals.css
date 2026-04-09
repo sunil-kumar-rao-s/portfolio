@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Enables smooth scrolling when you click the #projects or #contact anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Sets the base background so you don't get a flash of white when reloading */
+body {
+  background-color: #050505;
+  color: #d4d4d8;
+}
